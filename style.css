@@ -1,0 +1,118 @@
+body {
+  font-family: Arial, sans-serif;
+  background-color: white;
+  color: black;
+  margin: 0;
+}
+
+/* Top bar with the site name and links */
+.header {
+  background-color: black;
+  padding: 10px;
+}
+
+.site-name {
+  color: white;
+  font-size: 20px;
+  font-weight: bold;
+  text-decoration: none;
+  margin-right: 15px;
+}
+
+.nav-link {
+  color: white;
+  background-color: #cc0000;
+  padding: 6px 10px;
+  text-decoration: none;
+}
+
+.nav-link.active {
+  color: #cc0000;
+  background-color: white;
+}
+
+/* Space around the page content */
+.content {
+  width: 90%;
+  max-width: 800px;
+  margin: 20px auto;
+}
+
+/* Red headings */
+h1 {
+  color: #cc0000;
+}
+
+h2 {
+  color: #cc0000;
+  margin-top: 30px;
+}
+
+h3 {
+  color: #cc0000;
+  margin-top: 0;
+}
+
+/* Square boxes with black borders */
+.box {
+  border: 2px solid black;
+  padding: 15px;
+  margin-bottom: 15px;
+}
+
+.center {
+  text-align: center;
+}
+
+.small-red {
+  color: #cc0000;
+  font-weight: bold;
+  margin-top: 0;
+}
+
+/* Red button */
+.button {
+  display: inline-block;
+  color: white;
+  background-color: #cc0000;
+  border: 2px solid black;
+  padding: 8px 15px;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+/* Lists with square borders */
+.facts {
+  border: 2px solid black;
+  padding: 15px 15px 15px 35px;
+}
+
+.facts li {
+  margin-bottom: 8px;
+}
+
+/* Links inside the boxes */
+.card-link {
+  color: #cc0000;
+  font-weight: bold;
+}
+
+/* Small warning box */
+.note {
+  background-color: #ffe6e6;
+}
+
+/* Disclaimer box */
+.disclaimer {
+  border: 2px dashed #cc0000;
+  font-size: 14px;
+}
+
+/* Bottom bar */
+.footer {
+  background-color: black;
+  color: white;
+  text-align: center;
+  padding: 10px;
+  margin-top: 30px;
+}
